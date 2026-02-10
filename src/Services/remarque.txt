@@ -1,0 +1,9 @@
+ ascpet architecturale : des question d'entretien 
+le role de service : envoie des requetes vere le back    (http) yyjiiblii les donne mil backend 
+kiifeh naayet il page fil page principal : !!!appel de selector!!  mawjouud fil .ts :cest statique (relation entre les composantss )
+{{title}}:: !!string interpolation!! (bach taayet il variable mil ts lil html) meme compasant 
+     ts ______sense 1 _________ html (string interpolation :: affichier la valeur du variable(walat visible grace au databinding) ) 
+               DataBinding : communication  
+ quelle est le pattrant utulisee dans le framwork angular : !!pattrant observable !! ::     *obrevable: back ili bach yhkii l service o yaatih lmes donnees 
+ *subscriber: howa service il est a lecoute 
+ *notification : se sont les donnees               

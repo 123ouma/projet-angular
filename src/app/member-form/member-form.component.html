@@ -1,0 +1,39 @@
+<form [formGroup]="form"(ngSubmit)= "sub()">
+<p>
+  <mat-form-field appearance="fill">
+  
+    <input matInput placeholder="cin" formControlName="cin">
+  </mat-form-field>
+</p>
+<br>
+<p>
+  <mat-form-field appearance="fill">
+  
+    <input matInput placeholder="name" formControlName="name">
+  </mat-form-field>
+</p>
+<br>
+<p>
+  <mat-form-field appearance="fill">
+  
+    <input matInput placeholder="type"  formControlName="type">
+  </mat-form-field>
+</p>
+<br>
+<p>
+  <mat-form-field appearance="fill"     >
+  
+    <input matInput placeholder="cv"    formControlName="cv">
+  </mat-form-field>
+</p>
+<br>
+<p>
+  <mat-form-field appearance="fill">
+  
+    <input matInput placeholder="createddate"   formControlName="createddate">
+  </mat-form-field>
+</p>
+<br>
+<button mat-raised-button color="primary">Submit</button>
+
+</form>
